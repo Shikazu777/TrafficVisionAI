@@ -1,0 +1,21 @@
+C → Crossing Line
+
+E → Entry Line
+
+X → Exit Line
+
+P → Parking Zone
+
+ESC → Cancel Drawing
+
+BACKSPACE → Undo Last Point
+
+DELETE → Delete Selected Object
+
+S → Save Layout
+
+L → Load Layout
+
+R → Reset Counts
+
+Q → Quit
